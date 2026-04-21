@@ -1,0 +1,13 @@
+{
+  "tasks": [
+    {
+      "title": "Learn Angular",
+      "id": "1IiDbVPdJNU"
+    },
+    {
+      "title": "Prepare for the Interview",
+      "id": "p7svD3gMR70"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
